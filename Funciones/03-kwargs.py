@@ -1,16 +1,6 @@
 def get_product(**datos):
-    print(datos)
+    print (datos["id"],datos["name"])
 
-
-get_product(id="ide",
-            name="Iphone",
-            desc="Esto es una iphone")
-
-
-def get_product(**datos):
-    print(datos["name"], datos["desc"])
-
-
-get_product(id="ide",
-            name="Iphone",
-            desc="Esto es una iphone")
+get_product(id= "identificador",
+            name= "Iphone",
+            desc = "Esto es un iphone")

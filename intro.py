@@ -1,4 +1,6 @@
-"""Introducción a Python"""
+"""Introdiccion a Python"""
 
-print ("Hola Mundo!!!!!")
-print ("El weta! " * 4)
+print("Hola Mundo!!")
+print("El weta " * 2)
+
+

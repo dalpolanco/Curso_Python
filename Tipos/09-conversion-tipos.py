@@ -1,4 +1,4 @@
-# x = input("")
+x = input("")
 
 # int()
 # str()

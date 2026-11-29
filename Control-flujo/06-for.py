@@ -1,11 +1,11 @@
-buscar = 6
-for numero in range(5):
+buscar = 10
+for numero in range(11):
     print(numero)
     if numero == buscar:
         print("Encontrado", buscar)
         break
 else:
-    print("No encontre el numero buscado :(")
-
-for char in "Ultima Python":
-    print(char)
+    print("No encontre el numero buscado")
+    
+# for char in "ULTIMATE PYTHON":
+#     print(char)

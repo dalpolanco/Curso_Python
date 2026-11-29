@@ -1,9 +1,8 @@
-mascotas = ["Pelusa", "Wolf", "Pulga", "Felipe", "Wolf", "Chanchito Feliz"]
+#mascotas = ["PELUSA","PULGA","FELIPE","DOKI","WOLRF"]
 
-# print(mascotas.index("Pulga"))
-# print(mascotas.index("Wolf"))
+mascotas2 = ["PELUSA","WOLRF","FELIPE","DOKI","WOLRF"]
 
-print(mascotas.count("Wolf"))  # calcula la cantidad de elementos de la lista
+print(mascotas2.count("WOLRF"))
 
-if "Wolf" in mascotas:
-    print(mascotas.index("Wolf"))
+if "WOLRF" in mascotas2:
+    print(mascotas2.index("WOLRF"))

@@ -1,28 +1,16 @@
-numeros = [1, 2, 3]
-
+numeros =  [1 , 2 , 3]
 letras = ["a", "b", "c"]
-palabras = ["chanchito", "feliz"]
-palabrasfelices = ["chanchito", "feliz", "Felipe", "alumno"]
-
-
-booleans = [True, False, True, True]
-
-
+palabras = ["chanchito", "Felices"]
+PalabrasFelices = ["chanchito","Feliz","Felipe","alumno"]
+boleans = [True, False, True, True]
 matriz = [[0, 1], [1, 0]]
 
-
-ceros = [0] * 10
-# print(ceros)
-
-ceros = [0, 1] * 10
-# print(ceros)
+ceros = [0,1] * 10
 
 alfanumerico = numeros + letras
-print(alfanumerico)
 
-rango = list(range(10))
 rango = list(range(1, 11))
-print(rango)
 
 chars = list("Hola Mundo")
+
 print(chars)

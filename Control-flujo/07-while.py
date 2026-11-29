@@ -1,15 +1,10 @@
 # numero = 1
-# while numero < 100:
+# while numero < 128:
 #     print(numero)
 #     numero *= 2
 
-# comando = ""
+comando = ""
 
-# while comando.lower() != "salir":
-#     comando = input("$ ")
-
-while True:
-    comando = input("$")
+while comando != "salir":
+    comando = input("$ ")
     print(comando)
-    if comando.lower() == "salir":
-        break

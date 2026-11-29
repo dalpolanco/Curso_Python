@@ -1,12 +1,34 @@
-# and, or, not
+#and,or,not
 
-gas = False
+# gas = True
+# encendido = True
+
+# if gas and encendido:
+#     print ("Puedes avanzar")
+
+
+# gas = False
+# encendido = True
+
+# if gas or encendido:
+#     print ("Puedes avanzar")
+
+# gas = False
+# encendido = False
+
+# if gas or encendido:
+#     print ("Puedes avanzar")
+
+
+# gas = False
+# encendido = False
+
+# if not gas or encendido:
+#     print ("Puedes avanzar")
+
+gas = True
 encendido = True
 edad = 18
 
-# if not gas and encendido and edad > 17:
-# print("Puedes avanzar")
-
-
-if not gas or encendido or edad > 17:
+if gas and encendido and edad > 17:
     print("Puedes avanzar")

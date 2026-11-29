@@ -1,11 +1,8 @@
-mascotas = ["Pelusa", "Pulga", "Felipe", "Chanchito Feliz"]
+mascotas = ["PELUSA","PULGA","FELIPE","DOKI"]
 
-for mascota in mascotas:
+#for mascota in mascotas:
+#    print(mascota)
+
+
+for mascota in enumerarte mascotas():
     print(mascota)
-
-
-for mascota in enumerate(mascotas):
-    print(mascota)
-
-for indice,     mascota in enumerate(mascotas):
-    print(indice, mascota)

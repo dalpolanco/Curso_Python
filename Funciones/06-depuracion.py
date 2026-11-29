@@ -3,8 +3,8 @@ def largo(texto):
     for _ in texto:
         resultado += 1
     return resultado
+    
 
-
-print("chanchito")
+print ("Chanchito")
 l = largo("Hola Mundo")
 print(l)
