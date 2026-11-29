@@ -10,3 +10,4 @@ segundo = set(segundo)
 print(primer | segundo) # operador de union
 print(primer & segundo) # operador de interseccion
 print(primer - segundo) # operador de diferencia
+print(primer ^ segundo) # operador de diferencia simetrica
