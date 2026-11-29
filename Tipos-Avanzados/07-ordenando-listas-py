@@ -6,4 +6,10 @@ numeros2 = sorted(numeros)
 print(numeros)
 print(numeros2)
 
-usuarios = [[4, "CHANCHITO"], [1, "FELIPE"], [5, "PULGA"]]
+usuarios = [["CHANCHITO", 4], ["FELIPE", 1], ["PULGA", 5]]
+
+def ordena(elemento):
+    return elemento[1]
+
+usuarios.sort(key=ordena, reverse=True)
+print(usuarios)
